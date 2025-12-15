@@ -56,6 +56,6 @@ Cross‑validation scores aligned closely with final held‑out test performance
 - Validation discipline (nested CV, clean train‑test splits) was critical to distinguish real gains from overfitting.
 
 ## 5. Final Model Performance
-F1‑Score: ~99.2 on held‑out test set. (0 type-1 errors detected/No Malignant cases misclassified. One type-2 Error detected/One Benign case misclassified )
+F1‑Score: ~99.2 on held‑out test set. (0 type-2 errors detected/No Malignant cases misclassified. One type-1 Error detected/One Benign case misclassified )
 
 Conclusion: The stacked ensemble generalizes well and represents a reliable, if more complex, upgrade over standalone logistic regression.
